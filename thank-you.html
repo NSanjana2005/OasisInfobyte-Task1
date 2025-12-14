@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Thank You</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      padding: 100px;
+      background: #f0f0f0;
+    }
+    button {
+      padding: 12px 25px;
+      font-size: 16px;
+      cursor: pointer;
+      background: #8a2be2;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      margin-top: 20px;
+      transition: 0.3s;
+    }
+    button:hover {
+      background: #ff69b4;
+    }
+  </style>
+</head>
+<body>
+  <h1>Thank You!</h1>
+  <p>Your message has been sent successfully.</p>
+  <button onclick="goBack()">Go Back</button>
+
+  <script>
+    function goBack() {
+      // Replace with the URL of your portfolio contact page
+      window.location.href = 'index.html#contact'; 
+      // This will reload the page and scroll to contact section
+    }
+  </script>
+</body>
+</html>
